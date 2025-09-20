@@ -1,6 +1,6 @@
 from cmput274 import *
 # The line above should appear in all of your assignment solutions
-# a the very start.
+# at the very start.
 
 def f1(s, c):
   '''
